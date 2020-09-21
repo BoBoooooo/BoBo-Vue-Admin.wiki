@@ -1,8 +1,8 @@
-# CrudTable
+# 🐝 CrudTable
 
-#### 更新时间:2020年09月19日21:00:05
+**🔵 更新时间:2020年09月19日21:00:05**
 
-### props
+## 🔸props
 
 |          参数          |                               说明                                |      类型       |                 可选值                  |  默认值   |
 | :--------------------: | :---------------------------------------------------------------: | :-------------: | :-------------------------------------: | :-------: |
@@ -21,7 +21,6 @@
 |      visibleList       |                         内部元素显示控制(详情看代码)                          |     Object      |                    -                    |    {}     |
 |       tableTitle       |                             表格标题                              |     String      |                    -                    |    ''     |
 |      tableParams       |                   表格请求参数(带查询参数请求)                    |  Object,Array   |                    -                    |    {}     |
-
 |        textMap         |                          表单对话框标题                           |     Object      | { add:'添加',edit:'编辑',detail:'查看'} |    {}     |
 |     promiseForDel      |                    自定义删除按钮 promise 请求                    |    Function     |      promiseForDel({ id: row.id })      |   null    |
 |    promiseForSelect    |                    自定义列表查询 promise 请求                    |    Function     |                    -                    |   null    |
@@ -44,7 +43,8 @@
 |      actionColumnWidth      |                     操作列宽度(有时需要直接指定列宽)                    | Number |                    -                    |  null    |
 |      stripe      |                     斑马纹                     | Boolean |                    -                    |  false    |
 |      border      |                     是否有边框                     | Boolean |                    -                    |  true    |
-### events
+
+## 🔸Events
 
 | 事件名称  |             说明             |                      回调参数                      |
 | :-------: | :--------------------------: | :------------------------------------------------: |
@@ -53,7 +53,7 @@
 |  change   | 监听 dialog 中 form 对象改变 | 返回当前表单对象以及当前表单 json (params: Object) |
 | btnOnClick |           表单内按钮组件点击回填           |             widget(表单组件json)              |
 
-### slots
+## 🔸Slots
 
 |    插槽名称     |                   说明                   |
 | :-------------: | :--------------------------------------: |
@@ -61,7 +61,7 @@
 |  btnBarPrevBtn  |           自定义右上角前置按钮           |
 |    btnCustom    |      自定义操作按钮 参数为 row 对象      |
 
-### methods
+## 🔸Methods
 
 |   方法名    |     说明     | 参数 |
 | :---------: | :----------: | :--: |

@@ -39,7 +39,6 @@
 |      showColumnIndex      |                     是否显示序号列                     | Boolean |                    -                    |   false    |
 |      border      |                     是否有边框                     | Boolean |                    -                    |  true    |
 |      formTableConfig      |                     表单中表格的tableConfig                     | Object |                    -                    |   详情看GenerateFormItem中解释    |
-|      formValuesAsync      |                     异步更新表单数据                     | Object |                    -                    |  外层异步传入数据更新表单,注意不能直接修改formValues    |
 |      actionColumnWidth      |                     操作列宽度(有时需要直接指定列宽)                    | Number |                    -                    |  null    |
 |      stripe      |                     斑马纹                     | Boolean |                    -                    |  false    |
 |      border      |                     是否有边框                     | Boolean |                    -                    |  true    |

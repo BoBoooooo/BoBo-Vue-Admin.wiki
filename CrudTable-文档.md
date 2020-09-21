@@ -56,7 +56,7 @@
 
 |    插槽名称     |                   说明                   |
 | :-------------: | :--------------------------------------: |
-| columnFormatter | 自定义列,结合 BaseTable 以及表格设计使用 |
+| columnFormatter | 自定义列,结合表格设计使用 |
 |  btnBarPrevBtn  |           自定义右上角前置按钮           |
 |    btnCustom    |      自定义操作按钮 参数为 row 对象      |
 

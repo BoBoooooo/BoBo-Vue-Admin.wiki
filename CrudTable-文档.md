@@ -47,7 +47,7 @@
 
 | 事件名称  |             说明             |                      回调参数                      |
 | :-------: | :--------------------------: | :------------------------------------------------: |
-|   done    |       表格数据请求完成       |              整个 BaseTable 组件对象               |
+|   done    |       表格数据请求完成       |              整个CrudTable组件             |
 | selection |           多选事件           |              选中的行 (params: Array)              |
 |  change   | 监听 dialog 中 form 对象改变 | 返回当前表单对象以及当前表单 json (params: Object) |
 | btnOnClick |           表单内按钮组件点击回填           |             widget(表单组件json)              |
